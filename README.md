@@ -18,3 +18,4 @@ source .venv/bin/activate  # On macOS/Linux
 pip install -r requirements.txt
 ```
 
+# NeuroScale
